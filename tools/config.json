@@ -1,0 +1,33 @@
+{
+ "n": 4884,
+ "name": "Capsule Wardrobe Curator",
+ "function": "capsule wardrobe curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffc6ff",
+ "layout": "fitting",
+ "port": 48840,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (capsule wardrobe pieces)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffc6ff\" stroke-width=\"6\"/><rect x=\"64\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#ffc6ff\"/><rect x=\"26\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#ffc6ff\" opacity=\"0.55\"/><rect x=\"64\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffc6ff\" stroke-width=\"6\"/></svg>"
+}
